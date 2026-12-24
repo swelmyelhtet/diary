@@ -468,7 +468,7 @@ window.onload = function () {
         initWebsite();
       }
     }, 500);
-  }, 2500);
+  }, 1000);
 };
 
 // ပုံပေါ်မှာ context menu (Right click/Long press) ပေါ်မလာအောင် ပိတ်ခြင်း
