@@ -56,7 +56,7 @@ function checkPIN() {
         document.getElementById("main-content").classList.add("show");
         initWebsite();
       }, 500);
-    }, 2000);
+    }, 1000);
   } else {
     // ၁။ စာသားပြမယ်
     errorElem.style.visibility = "visible";
